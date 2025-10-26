@@ -1,0 +1,35 @@
+{
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.4",
+    "type": "AdaptiveCard",
+    "body": [
+        {
+            "type": "TextBlock",
+            "size": "Medium",
+            "weight": "Bolder",
+            "text": "${title}"
+        },
+        {
+            "type": "TextBlock",
+            "text": "${body}",
+            "wrap": true
+        }
+    ],
+    "actions": [
+        {
+            "type": "Action.OpenUrl",
+            "title": "M365 Agents Toolkit Docs",
+            "url": "https://learn.microsoft.com/microsoftteams/platform/toolkit/install-teams-toolkit"
+        },
+        {
+            "type": "Action.OpenUrl",
+            "title": "Teams Ai v2 Docs",
+            "url": "https://microsoft.github.io/teams-ai/welcome"
+        },
+        {
+            "type": "Action.OpenUrl",
+            "title": "Adaptive Card Designer",
+            "url": "https://adaptivecards.microsoft.com/designer.html"
+        }
+    ]
+}
